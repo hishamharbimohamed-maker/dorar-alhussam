@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hishamharbimohamed-maker.github.io/dorar-alhussam/sitemap.xml
