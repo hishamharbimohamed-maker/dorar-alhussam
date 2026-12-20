@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="دوار الحسام لأعمال الأسفلت والطرق. تنفيذ سفلتة الطرق والساحات والمواقف في جميع مناطق المملكة العربية السعودية.">
+<title>دوار الحسام | أعمال الأسفلت والطرق</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #101820;
+  color: white;
+  line-height: 1.8;
+}
+
+header {
+  background: #18232c;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e6a52e;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #f2b544;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.hero {
+  text-align: center;
+  padding: 95px 20px;
+  background:
+    linear-gradient(135deg, #18232c, #34414a);
+}
+
+.hero h1 {
+  font-size: 38px;
+  color: #f2b544;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #e6a52e;
+  color: #17212a;
+  padding: 12px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 5px;
+}
+
+section {
+  padding: 55px 7%;
+  text-align: center;
+}
+
+h2 {
+  color: #f2b544;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 18px;
+}
+
+.service {
+  background: #202e38;
+  padding: 25px 15px;
+  border-radius: 10px;
+  border: 1px solid #394852;
+}
+
+.service h3 {
+  color: #f2b544;
+  margin-bottom: 10px;
+}
+
+.about {
+  background: #192630;
+}
+
+.contact {
+  background: #202e38;
+}
+
+footer {
+  background: #0a1117;
+  text-align: center;
+  padding: 20px;
+  color: #bbb;
+}
+
+.whatsapp {
+  background: #20bd65;
+  color: white;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 13px;
+    margin: 5px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">دوار الحسام</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">اتصل بنا</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>دوار الحسام لأعمال الأسفلت والطرق</h1>
+  <p>
+    تنفيذ أعمال السفلتة والطرق والساحات
+    باحترافية وجودة عالية
+  </p>
+  <p>نخدم جميع مناطق المملكة العربية السعودية</p>
+
+  <a class="btn whatsapp"
+  href="https://wa.me/966502492677?text=السلام%20عليكم،%20أرغب%20في%20طلب%20عرض%20سعر%20لأعمال%20الأسفلت"
+  target="_blank">اطلب عرض سعر عبر واتساب</a>
+</div>
+
+<section id="services">
+  <h2>خدماتنا</h2>
+
+  <div class="services">
+
+    <div class="service">
+      <h3>سفلتة الطرق</h3>
+      <p>تنفيذ أعمال سفلتة الطرق والشوارع.</p>
+    </div>
+
+    <div class="service">
+      <h3>سفلتة الساحات</h3>
+      <p>سفلتة ساحات المصانع والمستودعات.</p>
+    </div>
+
+    <div class="service">
+      <h3>مواقف السيارات</h3>
+      <p>تنفيذ مواقف السيارات والمداخل.</p>
+    </div>
+
+    <div class="service">
+      <h3>صيانة الأسفلت</h3>
+      <p>أعمال صيانة وإعادة تأهيل الطرق.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>من نحن</h2>
+  <p>
+    دوار الحسام لأعمال الأسفلت والطرق،
+    نسعى لتقديم خدمات تنفيذ السفلتة
+    للمشاريع التجارية والخاصة ومشاريع الطرق،
+    ونستقبل طلبات العملاء من جميع مناطق
+    المملكة العربية السعودية.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>تواصل معنا</h2>
+  <p>للاستفسار وطلب عروض الأسعار</p>
+
+  <p>واتساب: 0502492677</p>
+
+  <a class="btn whatsapp"
+  href="https://wa.me/966502492677"
+  target="_blank">تواصل معنا عبر واتساب</a>
+
+  <a class="btn"
+  href="tel:+966502492677">اتصل الآن</a>
+</section>
+
+<footer>
+  © 2026 دوار الحسام لأعمال الأسفلت والطرق
+  <br>
+  جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
