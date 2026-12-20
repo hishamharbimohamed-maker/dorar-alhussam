@@ -1,1 +1,448 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="دوار الحسام لأعمال الأسفلت والطرق. سفلتة الطرق والساحات والمواقف في جميع مناطق المملكة العربية السعودية.">
+<title>دوار الحسام | سفلتة الطرق والأسفلت</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #101820;
+  color: #fff;
+  line-height: 1.9;
+}
+
+header {
+  background: #17232d;
+  padding: 15px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #dba638;
+}
+
+.logo {
+  color: #f2b544;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 8px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #f2b544;
+}
+
+.hero {
+  min-height: 470px;
+  padding: 90px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+  linear-gradient(135deg, #111b23, #34424b);
+  border-bottom: 4px solid #dba638;
+}
+
+.hero h1 {
+  color: #f2b544;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 12px 25px;
+  margin: 8px;
+  border-radius: 7px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.gold {
+  background: #e6ad3e;
+  color: #101820;
+}
+
+.green {
+  background: #20bd65;
+  color: white;
+}
+
+section {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.section-title {
+  color: #f2b544;
+  font-size: 29px;
+  margin-bottom: 30px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.service {
+  background: #202e38;
+  padding: 25px 15px;
+  border: 1px solid #46545e;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.service:hover {
+  border-color: #e6ad3e;
+  transform: translateY(-5px);
+}
+
+.service .symbol {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.service h3 {
+  color: #f2b544;
+  margin-bottom: 10px;
+}
+
+.about {
+  background: #192630;
+}
+
+.about p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 18px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit, minmax(190px, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.feature {
+  background: #263641;
+  padding: 18px;
+  border-radius: 9px;
+}
+
+.contact {
+  background: #202e38;
+}
+
+.contact p {
+  margin: 10px;
+  font-size: 18px;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 25px auto 0;
+  text-align: right;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border-radius: 7px;
+  border: 1px solid #65737c;
+  background: #101820;
+  color: white;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.contact-form button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #090f14;
+  color: #bbb;
+}
+
+.floating {
+  position: fixed;
+  bottom: 20px;
+  left: 18px;
+  background: #20bd65;
+  color: white;
+  padding: 12px 17px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 3px 12px #0008;
+  z-index: 10;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+    gap: 12px;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 3px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 400px;
+    padding: 60px 15px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  section {
+    padding: 45px 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🚧 دوار الحسام</div>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل معنا</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+
+  <h1>دوار الحسام لأعمال الأسفلت والطرق</h1>
+
+  <p>خبرة في تنفيذ أعمال السفلتة والطرق والساحات</p>
+
+  <p>نستقبل طلبات المشاريع من جميع مناطق المملكة العربية السعودية</p>
+
+  <div>
+    <a class="btn green"
+    href="https://wa.me/966502492677"
+    target="_blank">
+    تواصل معنا عبر واتساب
+    </a>
+
+    <a class="btn gold" href="tel:+966502492677">
+    اتصل الآن
+    </a>
+  </div>
+
+</div>
+
+<section id="services">
+
+  <h2 class="section-title">خدماتنا</h2>
+
+  <div class="services">
+
+    <div class="service">
+      <div class="symbol">🛣️</div>
+      <h3>سفلتة الطرق والشوارع</h3>
+      <p>تنفيذ أعمال سفلتة الطرق والشوارع والممرات.</p>
+    </div>
+
+    <div class="service">
+      <div class="symbol">🏗️</div>
+      <h3>سفلتة الساحات</h3>
+      <p>سفلتة ساحات المصانع والمستودعات والأحواش.</p>
+    </div>
+
+    <div class="service">
+      <div class="symbol">🚗</div>
+      <h3>مواقف السيارات</h3>
+      <p>تنفيذ مواقف السيارات والمداخل والمخارج.</p>
+    </div>
+
+    <div class="service">
+      <div class="symbol">🔧</div>
+      <h3>صيانة الأسفلت</h3>
+      <p>أعمال الصيانة وإعادة تأهيل الطرق القديمة.</p>
+    </div>
+
+    <div class="service">
+      <div class="symbol">🏢</div>
+      <h3>المشاريع التجارية</h3>
+      <p>أعمال السفلتة للمشاريع والمنشآت التجارية.</p>
+    </div>
+
+    <div class="service">
+      <div class="symbol">🚜</div>
+      <h3>أعمال تجهيز الطرق</h3>
+      <p>أعمال تجهيز المواقع قبل تنفيذ السفلتة حسب متطلبات المشروع.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+
+  <h2 class="section-title">من نحن</h2>
+
+  <p>
+  دوار الحسام لأعمال الأسفلت والطرق،
+  نعمل على استقبال وتنفيذ طلبات مشاريع السفلتة
+  للقطاع التجاري والخاص ومشاريع الطرق.
+  نسعى إلى تقديم أعمال منظمة وفق متطلبات كل مشروع،
+  ونستقبل طلبات العملاء في جميع مناطق المملكة العربية السعودية.
+  </p>
+
+  <div class="features">
+
+    <div class="feature">
+      <h3>📍 نطاق العمل</h3>
+      <p>جميع مناطق المملكة</p>
+    </div>
+
+    <div class="feature">
+      <h3>🤝 خدمة العملاء</h3>
+      <p>استقبال الاستفسارات وطلبات الأسعار</p>
+    </div>
+
+    <div class="feature">
+      <h3>📋 عروض الأسعار</h3>
+      <p>دراسة متطلبات المشروع</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+
+  <h2 class="section-title">اطلب عرض سعر لمشروعك</h2>
+
+  <p>أرسل لنا تفاصيل مشروع السفلتة وسنتواصل معك.</p>
+
+  <div class="contact-form">
+
+    <input id="name" type="text"
+    placeholder="اسم العميل">
+
+    <input id="city" type="text"
+    placeholder="المدينة أو المنطقة">
+
+    <input id="area" type="text"
+    placeholder="مساحة المشروع بالمتر المربع">
+
+    <textarea id="details" rows="4"
+    placeholder="اكتب تفاصيل المشروع ونوع العمل المطلوب"></textarea>
+
+    <button class="btn green" onclick="sendWhatsApp()">
+    إرسال طلب عرض السعر عبر واتساب
+    </button>
+
+  </div>
+
+  <p>رقم التواصل: 0502492677</p>
+
+  <a class="btn gold"
+  href="tel:+966502492677">
+  اتصال مباشر
+  </a>
+
+</section>
+
+<footer>
+  <h3>دوار الحسام لأعمال الأسفلت والطرق</h3>
+  <p>جميع مناطق المملكة العربية السعودية</p>
+  <p>© 2026 جميع الحقوق محفوظة</p>
+</footer>
+
+<a class="floating"
+href="https://wa.me/966502492677"
+target="_blank">
+واتساب
+</a>
+
+<script>
+function sendWhatsApp() {
+
+  const name = document.getElementById("name").value;
+  const city = document.getElementById("city").value;
+  const area = document.getElementById("area").value;
+  const details = document.getElementById("details").value;
+
+  if (!name || !city) {
+    alert("فضلاً اكتب الاسم والمدينة");
+    return;
+  }
+
+  const message =
+  "السلام عليكم، أرغب في طلب عرض سعر من دوار الحسام.%0A" +
+  "اسم العميل: " + encodeURIComponent(name) + "%0A" +
+  "المدينة: " + encodeURIComponent(city) + "%0A" +
+  "المساحة: " + encodeURIComponent(area) + "%0A" +
+  "تفاصيل المشروع: " + encodeURIComponent(details);
+
+  window.open(
+    "https://wa.me/966502492677?text=" + message,
+    "_blank"
+  );
+}
+</script>
+
+</body>
+</html>
